@@ -7,6 +7,7 @@ package circulo;
 /**
  *
  * @author 6DAWT
+ * version 2.0
  */
 public class Circulo {
 
@@ -14,12 +15,21 @@ public class Circulo {
     private double centroY;
     private double radio;
 
+    /**
+     * 
+     * @param x
+     * @param y
+     * @param r 
+     */
     public Circulo(double x, double y, double r) {
         centroX = x;
         centroY = y;
         radio = r;
     }
-
+/**
+ * Constructor 
+ * @return 
+ */
     public double getCentroX() {
         return centroX;
     }
